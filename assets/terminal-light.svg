@@ -7,6 +7,112 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 .cursor {animation: blink 1.2s steps(1,end) infinite;}
 @keyframes blink {0%,55% {opacity:1} 56%,100% {opacity:0}}
 @media (prefers-reduced-motion: reduce) {.cursor {animation:none}}
+
+.reveal { animation: appear .55s ease-out both; }
+.stage1 { animation-delay: .7s; } .stage2 { animation-delay: 1.15s; }
+.stage3 { animation-delay: 1.65s; } .stage4 { animation-delay: 2.15s; }
+@keyframes appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.command { clip-path: inset(0 100% 0 0); animation: typing 1.1s steps(19,end) .15s forwards; }
+@keyframes typing { to { clip-path: inset(0 0 0 0); } }
+.activity { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity:.35; } 50% { opacity:1; } }
+@media (prefers-reduced-motion: reduce) { .reveal, .command, .activity { animation: none; clip-path: none; opacity: 1; } }
+
+.scan-line { animation: scan 3.8s ease-in-out infinite; }
+@keyframes scan { 0% { transform: translateY(0); opacity:0; } 12% { opacity:.75; } 85% { opacity:.6; } 100% { transform: translateY(104px); opacity:0; } }
+.led { animation: led 1.35s steps(1,end) infinite; }
+.led2 { animation: led 2.1s steps(1,end) .5s infinite; }
+@keyframes led { 0%, 42%, 62%, 100% { opacity:.24; } 43%, 61% { opacity:1; } }
+.palette { animation: colorpulse 3s ease-in-out infinite; }
+@keyframes colorpulse { 0%,100% { opacity:.6; } 50% { opacity:1; } }
+@media (prefers-reduced-motion: reduce) { .scan-line { display:none; } .led, .led2, .palette { animation:none; opacity:1; } }
+
+.typing-word { font-size:16px; fill:#29374b; }
+.typing-letter { opacity:0; }
+.typing-cursor { animation: terminal-cursor 12s step-end infinite; }
+.typing-cursor-block { animation: blink 1.2s steps(1,end) infinite; }
+.terminal-security-0 { animation: terminal-security-0 12s step-end infinite; }
+@keyframes terminal-security-0 { 0% { opacity:0; } 1.333333% { opacity:1; } 28.000000%, 100% { opacity:0; } }
+.terminal-security-1 { animation: terminal-security-1 12s step-end infinite; }
+@keyframes terminal-security-1 { 0% { opacity:0; } 2.666667% { opacity:1; } 27.000000%, 100% { opacity:0; } }
+.terminal-security-2 { animation: terminal-security-2 12s step-end infinite; }
+@keyframes terminal-security-2 { 0% { opacity:0; } 4.000000% { opacity:1; } 26.000000%, 100% { opacity:0; } }
+.terminal-security-3 { animation: terminal-security-3 12s step-end infinite; }
+@keyframes terminal-security-3 { 0% { opacity:0; } 5.333333% { opacity:1; } 25.000000%, 100% { opacity:0; } }
+.terminal-security-4 { animation: terminal-security-4 12s step-end infinite; }
+@keyframes terminal-security-4 { 0% { opacity:0; } 6.666667% { opacity:1; } 24.000000%, 100% { opacity:0; } }
+.terminal-security-5 { animation: terminal-security-5 12s step-end infinite; }
+@keyframes terminal-security-5 { 0% { opacity:0; } 8.000000% { opacity:1; } 23.000000%, 100% { opacity:0; } }
+.terminal-security-6 { animation: terminal-security-6 12s step-end infinite; }
+@keyframes terminal-security-6 { 0% { opacity:0; } 9.333333% { opacity:1; } 22.000000%, 100% { opacity:0; } }
+.terminal-security-7 { animation: terminal-security-7 12s step-end infinite; }
+@keyframes terminal-security-7 { 0% { opacity:0; } 10.666667% { opacity:1; } 21.000000%, 100% { opacity:0; } }
+.terminal-security-8 { animation: terminal-security-8 12s step-end infinite; }
+@keyframes terminal-security-8 { 0% { opacity:0; } 12.000000% { opacity:1; } 20.000000%, 100% { opacity:0; } }
+.terminal-cisco-0 { animation: terminal-cisco-0 12s step-end infinite; }
+@keyframes terminal-cisco-0 { 0% { opacity:0; } 34.800000% { opacity:1; } 57.000000%, 100% { opacity:0; } }
+.terminal-cisco-1 { animation: terminal-cisco-1 12s step-end infinite; }
+@keyframes terminal-cisco-1 { 0% { opacity:0; } 36.600000% { opacity:1; } 55.400000%, 100% { opacity:0; } }
+.terminal-cisco-2 { animation: terminal-cisco-2 12s step-end infinite; }
+@keyframes terminal-cisco-2 { 0% { opacity:0; } 38.400000% { opacity:1; } 53.800000%, 100% { opacity:0; } }
+.terminal-cisco-3 { animation: terminal-cisco-3 12s step-end infinite; }
+@keyframes terminal-cisco-3 { 0% { opacity:0; } 40.200000% { opacity:1; } 52.200000%, 100% { opacity:0; } }
+.terminal-cisco-4 { animation: terminal-cisco-4 12s step-end infinite; }
+@keyframes terminal-cisco-4 { 0% { opacity:0; } 42.000000% { opacity:1; } 50.600000%, 100% { opacity:0; } }
+.terminal-rede-0 { animation: terminal-rede-0 12s step-end infinite; }
+@keyframes terminal-rede-0 { 0% { opacity:0; } 65.000000% { opacity:1; } 86.000000%, 100% { opacity:0; } }
+.terminal-rede-1 { animation: terminal-rede-1 12s step-end infinite; }
+@keyframes terminal-rede-1 { 0% { opacity:0; } 67.000000% { opacity:1; } 84.000000%, 100% { opacity:0; } }
+.terminal-rede-2 { animation: terminal-rede-2 12s step-end infinite; }
+@keyframes terminal-rede-2 { 0% { opacity:0; } 69.000000% { opacity:1; } 82.000000%, 100% { opacity:0; } }
+.terminal-rede-3 { animation: terminal-rede-3 12s step-end infinite; }
+@keyframes terminal-rede-3 { 0% { opacity:0; } 71.000000% { opacity:1; } 80.000000%, 100% { opacity:0; } }
+@keyframes terminal-cursor {
+0.000000% { transform:translateX(0.000000px); }
+1.333333% { transform:translateX(9.640625px); }
+2.666667% { transform:translateX(19.281250px); }
+4.000000% { transform:translateX(28.921875px); }
+5.333333% { transform:translateX(38.562500px); }
+6.666667% { transform:translateX(48.203125px); }
+8.000000% { transform:translateX(57.843750px); }
+9.333333% { transform:translateX(67.484375px); }
+10.666667% { transform:translateX(77.125000px); }
+12.000000% { transform:translateX(86.765625px); }
+20.000000% { transform:translateX(77.125000px); }
+21.000000% { transform:translateX(67.484375px); }
+22.000000% { transform:translateX(57.843750px); }
+23.000000% { transform:translateX(48.203125px); }
+24.000000% { transform:translateX(38.562500px); }
+25.000000% { transform:translateX(28.921875px); }
+26.000000% { transform:translateX(19.281250px); }
+27.000000% { transform:translateX(9.640625px); }
+28.000000% { transform:translateX(0.000000px); }
+34.800000% { transform:translateX(9.640625px); }
+36.600000% { transform:translateX(19.281250px); }
+38.400000% { transform:translateX(28.921875px); }
+40.200000% { transform:translateX(38.562500px); }
+42.000000% { transform:translateX(48.203125px); }
+50.600000% { transform:translateX(38.562500px); }
+52.200000% { transform:translateX(28.921875px); }
+53.800000% { transform:translateX(19.281250px); }
+55.400000% { transform:translateX(9.640625px); }
+57.000000% { transform:translateX(0.000000px); }
+65.000000% { transform:translateX(9.640625px); }
+67.000000% { transform:translateX(19.281250px); }
+69.000000% { transform:translateX(28.921875px); }
+71.000000% { transform:translateX(38.562500px); }
+80.000000% { transform:translateX(28.921875px); }
+82.000000% { transform:translateX(19.281250px); }
+84.000000% { transform:translateX(9.640625px); }
+86.000000% { transform:translateX(0.000000px); }
+100.000000% { transform:translateX(0.000000px); }
+}
+@media (prefers-reduced-motion: reduce) {
+.typing-letter { animation:none; opacity:1; }
+.typing-cisco, .typing-rede { display:none; }
+.typing-cursor { animation:none; transform:translateX(86.765625px); }
+.typing-cursor-block { animation:none; }
+}
 </style>
 <rect x="1" y="1" width="1198" height="758" rx="18" fill="#ffffff" stroke="#d2dae4" stroke-width="2"/>
 <path d="M19 2H1181Q1198 2 1198 19V52H2V19Q2 2 19 2Z" fill="#f4f7fa"/>
@@ -17,7 +123,7 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 <path d="M2 52H1198" stroke="#d2dae4"/>
 <text x="30" y="93" fill="#227345" style="font-size:16px" >alexandre@workstation</text>
 <text x="234" y="93" fill="#63748b" style="font-size:16px" >:~$</text>
-<text x="280" y="93" fill="#29374b" style="font-size:16px" >fastfetch --profile</text>
+<text class="command" x="280" y="93" fill="#29374b" style="font-size:16px" >fastfetch --profile</text>
 <text x="1168" y="93" fill="#63748b" style="font-size:13px" text-anchor="end">~/about-me</text>
 <path d="M30 116H1170" stroke="#d2dae4"/>
 <path d="M394 148V654" stroke="#d2dae4"/>
@@ -39,66 +145,72 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 <text x="33" y="498" fill="#087b83" style="font-size:13.4px" xml:space="preserve"> /  [] [] [] [] [] [] [] [] []  \  .--.  </text>
 <text x="33" y="517" fill="#087b83" style="font-size:13.4px" xml:space="preserve">/  [] [] [] [] [] [] [] [] [] [] \ |  |  </text>
 <text x="33" y="536" fill="#087b83" style="font-size:13.4px" xml:space="preserve">&#x27;-------------------------------&#x27; &#x27;--&#x27;  </text>
+<rect x="70" y="271" width="139" height="1" rx="0.5" fill="#087b83" opacity=".5" class="scan-line"/>
+
+
 <text x="204" y="588" fill="#29374b" style="font-size:13px" text-anchor="middle" letter-spacing="0.5">CONFIGURE. DEFEND. BUILD.</text>
 <text x="204" y="615" fill="#63748b" style="font-size:12px" text-anchor="middle">[ CCNA ]  [ CMNA ]  [ FCA ] [ SC-900 ]</text>
-<text x="424" y="167" fill="#29374b" style="font-size:23px" font-weight="bold">Alexandre Andriani</text>
-<text x="424" y="195" fill="#087b83" style="font-size:16px" >Cibersegurança &amp; Redes</text>
-<text x="424" y="230" fill="#9a520d" style="font-size:16px" >OS</text>
-<text x="462.6" y="230" fill="#a5b3c4" style="font-size:16px" >...............................................</text>
-<text x="1168" y="230" fill="#235e92" style="font-size:16px" text-anchor="end">Windows 11 / Ubuntu 24.04</text>
-<text x="424" y="255" fill="#9a520d" style="font-size:16px" >Certificações</text>
-<text x="568.75" y="255" fill="#a5b3c4" style="font-size:16px" >............................................</text>
-<text x="1168" y="255" fill="#235e92" style="font-size:16px" text-anchor="end">CCNA / CMNA / FCA / SC-900</text>
-<text x="424" y="294" fill="#087b83" style="font-size:13px" >01</text>
-<text x="455" y="294" fill="#63748b" style="font-size:13px" letter-spacing="1.2">FOCO TÉCNICO</text>
+<text class="reveal stage1" x="424" y="167" fill="#29374b" style="font-size:23px" font-weight="bold">Alexandre Andriani</text>
+<text class="reveal stage1" x="424" y="195" fill="#087b83" style="font-size:16px" >Cibersegurança &amp; Redes</text>
+<text class="reveal stage1" x="424" y="230" fill="#9a520d" style="font-size:16px" >OS</text>
+<text class="reveal stage1" x="462.6" y="230" fill="#a5b3c4" style="font-size:16px" >...............................................</text>
+<text class="reveal stage1" x="1168" y="230" fill="#235e92" style="font-size:16px" text-anchor="end">Windows 11 / Ubuntu 24.04</text>
+<text class="reveal stage1" x="424" y="255" fill="#9a520d" style="font-size:16px" >Certificações</text>
+<text class="reveal stage1" x="568.75" y="255" fill="#a5b3c4" style="font-size:16px" >............................................</text>
+<text class="reveal stage1" x="1168" y="255" fill="#235e92" style="font-size:16px" text-anchor="end">CCNA / CMNA / FCA / SC-900</text>
+<text class="reveal stage2" x="424" y="294" fill="#087b83" style="font-size:13px" >01</text>
+<text class="reveal stage2" x="455" y="294" fill="#63748b" style="font-size:13px" letter-spacing="1.2">FOCO TÉCNICO</text>
 <path d="M581 290H1168" stroke="#d2dae4"/>
-<text x="424" y="323" fill="#9a520d" style="font-size:16px" >Redes</text>
-<text x="491.55" y="323" fill="#a5b3c4" style="font-size:16px" >............................................</text>
-<text x="1168" y="323" fill="#235e92" style="font-size:16px" text-anchor="end">Cisco / Meraki / Fortinet</text>
-<text x="424" y="348" fill="#9a520d" style="font-size:16px" >Foco</text>
-<text x="481.9" y="348" fill="#a5b3c4" style="font-size:16px" >....................................</text>
-<text x="1168" y="348" fill="#235e92" style="font-size:16px" text-anchor="end">Network Security / Hardening / VPN</text>
-<text x="424" y="373" fill="#9a520d" style="font-size:16px" >Proteção</text>
-<text x="520.5" y="373" fill="#a5b3c4" style="font-size:16px" >.................................</text>
-<text x="1168" y="373" fill="#235e92" style="font-size:16px" text-anchor="end">Firewalls / IDS/IPS / Segmentação</text>
-<text x="424" y="398" fill="#9a520d" style="font-size:16px" >Defesa</text>
-<text x="501.2" y="398" fill="#a5b3c4" style="font-size:16px" >......................................</text>
-<text x="1168" y="398" fill="#235e92" style="font-size:16px" text-anchor="end">Threat Hunting / Monitoramento</text>
-<text x="424" y="437" fill="#087b83" style="font-size:13px" >02</text>
-<text x="455" y="437" fill="#63748b" style="font-size:13px" letter-spacing="1.2">SEGURANÇA &amp; FERRAMENTAS</text>
+<text class="reveal stage2" x="424" y="323" fill="#9a520d" style="font-size:16px" >Redes</text>
+<text class="reveal stage2" x="491.55" y="323" fill="#a5b3c4" style="font-size:16px" >............................................</text>
+<text class="reveal stage2" x="1168" y="323" fill="#235e92" style="font-size:16px" text-anchor="end">Cisco / Meraki / Fortinet</text>
+<text class="reveal stage2" x="424" y="348" fill="#9a520d" style="font-size:16px" >Foco</text>
+<text class="reveal stage2" x="481.9" y="348" fill="#a5b3c4" style="font-size:16px" >....................................</text>
+<text class="reveal stage2" x="1168" y="348" fill="#235e92" style="font-size:16px" text-anchor="end">Network Security / Hardening / VPN</text>
+<text class="reveal stage2" x="424" y="373" fill="#9a520d" style="font-size:16px" >Proteção</text>
+<text class="reveal stage2" x="520.5" y="373" fill="#a5b3c4" style="font-size:16px" >.................................</text>
+<text class="reveal stage2" x="1168" y="373" fill="#235e92" style="font-size:16px" text-anchor="end">Firewalls / IDS/IPS / Segmentação</text>
+<text class="reveal stage2" x="424" y="398" fill="#9a520d" style="font-size:16px" >Defesa</text>
+<text class="reveal stage2" x="501.2" y="398" fill="#a5b3c4" style="font-size:16px" >......................................</text>
+<text class="reveal stage2" x="1168" y="398" fill="#235e92" style="font-size:16px" text-anchor="end">Threat Hunting / Monitoramento</text>
+<text class="reveal stage3" x="424" y="437" fill="#087b83" style="font-size:13px" >02</text>
+<text class="reveal stage3" x="455" y="437" fill="#63748b" style="font-size:13px" letter-spacing="1.2">SEGURANÇA &amp; FERRAMENTAS</text>
 <path d="M680 433H1168" stroke="#d2dae4"/>
-<text x="424" y="466" fill="#9a520d" style="font-size:16px" >Cloud</text>
-<text x="491.55" y="466" fill="#a5b3c4" style="font-size:16px" >........................................</text>
-<text x="1168" y="466" fill="#235e92" style="font-size:16px" text-anchor="end">Cisco Umbrella / DNS Security</text>
-<text x="424" y="491" fill="#9a520d" style="font-size:16px" >XDR</text>
-<text x="472.25" y="491" fill="#a5b3c4" style="font-size:16px" >.................................................</text>
-<text x="1168" y="491" fill="#235e92" style="font-size:16px" text-anchor="end">Microsoft Defender XDR</text>
-<text x="424" y="516" fill="#9a520d" style="font-size:16px" >Análise</text>
-<text x="510.85" y="516" fill="#a5b3c4" style="font-size:16px" >...........................................</text>
-<text x="1168" y="516" fill="#235e92" style="font-size:16px" text-anchor="end">KQL / Splunk / Wireshark</text>
-<text x="424" y="555" fill="#087b83" style="font-size:13px" >03</text>
-<text x="455" y="555" fill="#63748b" style="font-size:13px" letter-spacing="1.2">FORMAÇÃO &amp; IDIOMAS</text>
+<text class="reveal stage3" x="424" y="466" fill="#9a520d" style="font-size:16px" >Cloud</text>
+<text class="reveal stage3" x="491.55" y="466" fill="#a5b3c4" style="font-size:16px" >........................................</text>
+<text class="reveal stage3" x="1168" y="466" fill="#235e92" style="font-size:16px" text-anchor="end">Cisco Umbrella / DNS Security</text>
+<text class="reveal stage3" x="424" y="491" fill="#9a520d" style="font-size:16px" >XDR</text>
+<text class="reveal stage3" x="472.25" y="491" fill="#a5b3c4" style="font-size:16px" >.................................................</text>
+<text class="reveal stage3" x="1168" y="491" fill="#235e92" style="font-size:16px" text-anchor="end">Microsoft Defender XDR</text>
+<text class="reveal stage3" x="424" y="516" fill="#9a520d" style="font-size:16px" >Análise</text>
+<text class="reveal stage3" x="510.85" y="516" fill="#a5b3c4" style="font-size:16px" >...........................................</text>
+<text class="reveal stage3" x="1168" y="516" fill="#235e92" style="font-size:16px" text-anchor="end">KQL / Splunk / Wireshark</text>
+<text class="reveal stage4" x="424" y="555" fill="#087b83" style="font-size:13px" >03</text>
+<text class="reveal stage4" x="455" y="555" fill="#63748b" style="font-size:13px" letter-spacing="1.2">FORMAÇÃO &amp; IDIOMAS</text>
 <path d="M635 551H1168" stroke="#d2dae4"/>
-<text x="424" y="584" fill="#9a520d" style="font-size:16px" >Estudos</text>
-<text x="510.85" y="584" fill="#a5b3c4" style="font-size:16px" >......................................................</text>
-<text x="1168" y="584" fill="#235e92" style="font-size:16px" text-anchor="end">CCNP Security</text>
-<text x="424" y="609" fill="#9a520d" style="font-size:16px" >Idiomas</text>
-<text x="510.85" y="609" fill="#a5b3c4" style="font-size:16px" >.......................................</text>
-<text x="1168" y="609" fill="#235e92" style="font-size:16px" text-anchor="end">Português / Inglês / Francês</text>
-<text x="424" y="634" fill="#9a520d" style="font-size:16px" >Interesses</text>
-<text x="539.8" y="634" fill="#a5b3c4" style="font-size:16px" >...........................</text>
-<text x="1168" y="634" fill="#235e92" style="font-size:16px" text-anchor="end">Labs de redes / Segurança / Automação</text>
-<rect x="424" y="660" width="28" height="13" rx="0" fill="#29374b" />
-<rect x="452" y="660" width="28" height="13" rx="0" fill="#c54850" />
-<rect x="480" y="660" width="28" height="13" rx="0" fill="#9a520d" />
-<rect x="508" y="660" width="28" height="13" rx="0" fill="#a16a09" />
-<rect x="536" y="660" width="28" height="13" rx="0" fill="#227345" />
-<rect x="564" y="660" width="28" height="13" rx="0" fill="#087b83" />
-<rect x="592" y="660" width="28" height="13" rx="0" fill="#235e92" />
-<rect x="620" y="660" width="28" height="13" rx="0" fill="#7352aa" />
+<text class="reveal stage4" x="424" y="584" fill="#9a520d" style="font-size:16px" >Estudos</text>
+<text class="reveal stage4" x="510.85" y="584" fill="#a5b3c4" style="font-size:16px" >......................................................</text>
+<text class="reveal stage4" x="1168" y="584" fill="#235e92" style="font-size:16px" text-anchor="end">CCNP Security</text>
+<text class="reveal stage4" x="424" y="609" fill="#9a520d" style="font-size:16px" >Idiomas</text>
+<text class="reveal stage4" x="510.85" y="609" fill="#a5b3c4" style="font-size:16px" >.......................................</text>
+<text class="reveal stage4" x="1168" y="609" fill="#235e92" style="font-size:16px" text-anchor="end">Português / Inglês / Francês</text>
+<text class="reveal stage4" x="424" y="634" fill="#9a520d" style="font-size:16px" >Interesses</text>
+<text class="reveal stage4" x="539.8" y="634" fill="#a5b3c4" style="font-size:16px" >...........................</text>
+<text class="reveal stage4" x="1168" y="634" fill="#235e92" style="font-size:16px" text-anchor="end">Labs de redes / Segurança / Automação</text>
+<rect class="palette" x="424" y="660" width="28" height="13" rx="0" fill="#29374b" />
+<rect class="palette" style="animation-delay: 0.17s" x="452" y="660" width="28" height="13" rx="0" fill="#c54850" />
+<rect class="palette" style="animation-delay: 0.35s" x="480" y="660" width="28" height="13" rx="0" fill="#9a520d" />
+<rect class="palette" style="animation-delay: 0.53s" x="508" y="660" width="28" height="13" rx="0" fill="#a16a09" />
+<rect class="palette" style="animation-delay: 0.70s" x="536" y="660" width="28" height="13" rx="0" fill="#227345" />
+<rect class="palette" style="animation-delay: 0.88s" x="564" y="660" width="28" height="13" rx="0" fill="#087b83" />
+<rect class="palette" style="animation-delay: 1.05s" x="592" y="660" width="28" height="13" rx="0" fill="#235e92" />
+<rect class="palette" style="animation-delay: 1.23s" x="620" y="660" width="28" height="13" rx="0" fill="#7352aa" />
 <path d="M30 695H1170" stroke="#d2dae4"/>
 <text x="30" y="732" fill="#227345" style="font-size:16px" >alexandre@workstation</text>
 <text x="234" y="732" fill="#63748b" style="font-size:16px" >:~$</text>
-<rect x="280" y="717" width="10" height="18" rx="1" fill="#087b83" class="cursor"/>
+<g class="typing-word typing-security" aria-label="Segurança"><text y="732" x="280.000000" class="typing-letter terminal-security-0">S</text><text y="732" x="289.640625" class="typing-letter terminal-security-1">e</text><text y="732" x="299.281250" class="typing-letter terminal-security-2">g</text><text y="732" x="308.921875" class="typing-letter terminal-security-3">u</text><text y="732" x="318.562500" class="typing-letter terminal-security-4">r</text><text y="732" x="328.203125" class="typing-letter terminal-security-5">a</text><text y="732" x="337.843750" class="typing-letter terminal-security-6">n</text><text y="732" x="347.484375" class="typing-letter terminal-security-7">ç</text><text y="732" x="357.125000" class="typing-letter terminal-security-8">a</text></g>
+<g class="typing-word typing-cisco" aria-label="Cisco"><text y="732" x="280.000000" class="typing-letter terminal-cisco-0">C</text><text y="732" x="289.640625" class="typing-letter terminal-cisco-1">i</text><text y="732" x="299.281250" class="typing-letter terminal-cisco-2">s</text><text y="732" x="308.921875" class="typing-letter terminal-cisco-3">c</text><text y="732" x="318.562500" class="typing-letter terminal-cisco-4">o</text></g>
+<g class="typing-word typing-rede" aria-label="Rede"><text y="732" x="280.000000" class="typing-letter terminal-rede-0">R</text><text y="732" x="289.640625" class="typing-letter terminal-rede-1">e</text><text y="732" x="299.281250" class="typing-letter terminal-rede-2">d</text><text y="732" x="308.921875" class="typing-letter terminal-rede-3">e</text></g>
+<g class="typing-cursor"><rect x="280" y="717" width="9.64" height="18" rx="1" fill="#087b83" class="typing-cursor-block"/></g>
 <text x="1168" y="731" fill="#63748b" style="font-size:13px" text-anchor="end">redes · segurança · código</text>
 </svg>

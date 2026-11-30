@@ -196,8 +196,8 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 <text class="reveal stage3" x="424" y="437" fill="#087b83" style="font-size:13px" >02</text>
 <text class="reveal stage3" x="455" y="437" fill="#63748b" style="font-size:13px" letter-spacing="1.2">SEGURANÇA &amp; FERRAMENTAS</text>
 <path d="M680 433H1168" stroke="#d2dae4"/>
-<text class="reveal stage3" x="424" y="466" fill="#9a520d" style="font-size:16px" >Cloud</text>
-<text class="reveal stage3" x="491.55" y="466" fill="#a5b3c4" style="font-size:16px" >........................................</text>
+<text class="reveal stage3" x="424" y="466" fill="#9a520d" style="font-size:16px" >Segurança DNS</text>
+<text class="reveal stage3" x="568.75" y="466" fill="#a5b3c4" style="font-size:16px" >................................</text>
 <text class="reveal stage3" x="1168" y="466" fill="#235e92" style="font-size:16px" text-anchor="end">Cisco Umbrella / DNS Security</text>
 <text class="reveal stage3" x="424" y="491" fill="#9a520d" style="font-size:16px" >XDR</text>
 <text class="reveal stage3" x="472.25" y="491" fill="#a5b3c4" style="font-size:16px" >.................................................</text>

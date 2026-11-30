@@ -149,7 +149,7 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 
 
 <text x="204" y="588" fill="#29374b" style="font-size:13px" text-anchor="middle" letter-spacing="0.5">CONFIGURE. DEFEND. BUILD.</text>
-<text x="204" y="615" fill="#63748b" style="font-size:12px" text-anchor="middle">[ CCNA ]  [ CMNA ]  [ FCA ] [ SC-900 ]</text>
+<text x="204" y="615" fill="#63748b" style="font-size:12px" text-anchor="middle">[ CCNA ]  [ CMNA ]  [ FCA ] [ SC-900 ] [ SC-300 ]</text>
 <text class="reveal stage1" x="424" y="167" fill="#29374b" style="font-size:23px" font-weight="bold">Alexandre Andriani</text>
 <text class="reveal stage1" x="424" y="195" fill="#087b83" style="font-size:16px" >Cibersegurança &amp; Redes</text>
 <text class="reveal stage1" x="424" y="230" fill="#9a520d" style="font-size:16px" >OS</text>
@@ -157,7 +157,7 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 <text class="reveal stage1" x="1168" y="230" fill="#235e92" style="font-size:16px" text-anchor="end">Windows 11 / Ubuntu 24.04</text>
 <text class="reveal stage1" x="424" y="255" fill="#9a520d" style="font-size:16px" >Certificações</text>
 <text class="reveal stage1" x="568.75" y="255" fill="#a5b3c4" style="font-size:16px" >............................................</text>
-<text class="reveal stage1" x="1168" y="255" fill="#235e92" style="font-size:16px" text-anchor="end">CCNA / CMNA / FCA / SC-900</text>
+<text class="reveal stage1" x="1168" y="255" fill="#235e92" style="font-size:16px" text-anchor="end">CCNA / CMNA / FCA / SC-900 / SC-300</text>
 <text class="reveal stage2" x="424" y="294" fill="#087b83" style="font-size:13px" >01</text>
 <text class="reveal stage2" x="455" y="294" fill="#63748b" style="font-size:13px" letter-spacing="1.2">FOCO TÉCNICO</text>
 <path d="M581 290H1168" stroke="#d2dae4"/>
@@ -184,7 +184,7 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 <text class="reveal stage3" x="1168" y="491" fill="#235e92" style="font-size:16px" text-anchor="end">Microsoft Defender XDR</text>
 <text class="reveal stage3" x="424" y="516" fill="#9a520d" style="font-size:16px" >Análise</text>
 <text class="reveal stage3" x="510.85" y="516" fill="#a5b3c4" style="font-size:16px" >...........................................</text>
-<text class="reveal stage3" x="1168" y="516" fill="#235e92" style="font-size:16px" text-anchor="end">KQL / Splunk / Wireshark</text>
+<text class="reveal stage3" x="1168" y="516" fill="#235e92" style="font-size:16px" text-anchor="end">KQL / Sentinel / Wireshark</text>
 <text class="reveal stage4" x="424" y="555" fill="#087b83" style="font-size:13px" >03</text>
 <text class="reveal stage4" x="455" y="555" fill="#63748b" style="font-size:13px" letter-spacing="1.2">FORMAÇÃO &amp; IDIOMAS</text>
 <path d="M635 551H1168" stroke="#d2dae4"/>

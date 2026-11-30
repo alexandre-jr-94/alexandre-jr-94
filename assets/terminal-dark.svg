@@ -184,7 +184,7 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 <text class="reveal stage3" x="1168" y="491" fill="#afd2f5" style="font-size:16px" text-anchor="end">Microsoft Defender XDR</text>
 <text class="reveal stage3" x="424" y="516" fill="#eab980" style="font-size:16px" >Análise</text>
 <text class="reveal stage3" x="510.85" y="516" fill="#435267" style="font-size:16px" >...........................................</text>
-<text class="reveal stage3" x="1168" y="516" fill="#afd2f5" style="font-size:16px" text-anchor="end">KQL / Splunk / Wireshark</text>
+<text class="reveal stage3" x="1168" y="516" fill="#afd2f5" style="font-size:16px" text-anchor="end">KQL / Sentinel / Wireshark</text>
 <text class="reveal stage4" x="424" y="555" fill="#70d7dd" style="font-size:13px" >03</text>
 <text class="reveal stage4" x="455" y="555" fill="#8192a7" style="font-size:13px" letter-spacing="1.2">FORMAÇÃO &amp; IDIOMAS</text>
 <path d="M635 551H1168" stroke="#303b49"/>

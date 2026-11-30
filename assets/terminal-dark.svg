@@ -59,14 +59,24 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 @keyframes terminal-cisco-3 { 0% { opacity:0; } 40.200000% { opacity:1; } 52.200000%, 100% { opacity:0; } }
 .terminal-cisco-4 { animation: terminal-cisco-4 12s step-end infinite; }
 @keyframes terminal-cisco-4 { 0% { opacity:0; } 42.000000% { opacity:1; } 50.600000%, 100% { opacity:0; } }
-.terminal-rede-0 { animation: terminal-rede-0 12s step-end infinite; }
-@keyframes terminal-rede-0 { 0% { opacity:0; } 65.000000% { opacity:1; } 86.000000%, 100% { opacity:0; } }
-.terminal-rede-1 { animation: terminal-rede-1 12s step-end infinite; }
-@keyframes terminal-rede-1 { 0% { opacity:0; } 67.000000% { opacity:1; } 84.000000%, 100% { opacity:0; } }
-.terminal-rede-2 { animation: terminal-rede-2 12s step-end infinite; }
-@keyframes terminal-rede-2 { 0% { opacity:0; } 69.000000% { opacity:1; } 82.000000%, 100% { opacity:0; } }
-.terminal-rede-3 { animation: terminal-rede-3 12s step-end infinite; }
-@keyframes terminal-rede-3 { 0% { opacity:0; } 71.000000% { opacity:1; } 80.000000%, 100% { opacity:0; } }
+.terminal-microsoft-0 { animation: terminal-microsoft-0 12s step-end infinite; }
+@keyframes terminal-microsoft-0 { 0% { opacity:0; } 63.888889% { opacity:1; } 86.000000%, 100% { opacity:0; } }
+.terminal-microsoft-1 { animation: terminal-microsoft-1 12s step-end infinite; }
+@keyframes terminal-microsoft-1 { 0% { opacity:0; } 64.777778% { opacity:1; } 85.111111%, 100% { opacity:0; } }
+.terminal-microsoft-2 { animation: terminal-microsoft-2 12s step-end infinite; }
+@keyframes terminal-microsoft-2 { 0% { opacity:0; } 65.666667% { opacity:1; } 84.222222%, 100% { opacity:0; } }
+.terminal-microsoft-3 { animation: terminal-microsoft-3 12s step-end infinite; }
+@keyframes terminal-microsoft-3 { 0% { opacity:0; } 66.555556% { opacity:1; } 83.333333%, 100% { opacity:0; } }
+.terminal-microsoft-4 { animation: terminal-microsoft-4 12s step-end infinite; }
+@keyframes terminal-microsoft-4 { 0% { opacity:0; } 67.444444% { opacity:1; } 82.444444%, 100% { opacity:0; } }
+.terminal-microsoft-5 { animation: terminal-microsoft-5 12s step-end infinite; }
+@keyframes terminal-microsoft-5 { 0% { opacity:0; } 68.333333% { opacity:1; } 81.555556%, 100% { opacity:0; } }
+.terminal-microsoft-6 { animation: terminal-microsoft-6 12s step-end infinite; }
+@keyframes terminal-microsoft-6 { 0% { opacity:0; } 69.222222% { opacity:1; } 80.666667%, 100% { opacity:0; } }
+.terminal-microsoft-7 { animation: terminal-microsoft-7 12s step-end infinite; }
+@keyframes terminal-microsoft-7 { 0% { opacity:0; } 70.111111% { opacity:1; } 79.777778%, 100% { opacity:0; } }
+.terminal-microsoft-8 { animation: terminal-microsoft-8 12s step-end infinite; }
+@keyframes terminal-microsoft-8 { 0% { opacity:0; } 71.000000% { opacity:1; } 78.888889%, 100% { opacity:0; } }
 @keyframes terminal-cursor {
 0.000000% { transform:translateX(0.000000px); }
 1.333333% { transform:translateX(9.640625px); }
@@ -97,19 +107,29 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 53.800000% { transform:translateX(19.281250px); }
 55.400000% { transform:translateX(9.640625px); }
 57.000000% { transform:translateX(0.000000px); }
-65.000000% { transform:translateX(9.640625px); }
-67.000000% { transform:translateX(19.281250px); }
-69.000000% { transform:translateX(28.921875px); }
-71.000000% { transform:translateX(38.562500px); }
-80.000000% { transform:translateX(28.921875px); }
-82.000000% { transform:translateX(19.281250px); }
-84.000000% { transform:translateX(9.640625px); }
+63.888889% { transform:translateX(9.640625px); }
+64.777778% { transform:translateX(19.281250px); }
+65.666667% { transform:translateX(28.921875px); }
+66.555556% { transform:translateX(38.562500px); }
+67.444444% { transform:translateX(48.203125px); }
+68.333333% { transform:translateX(57.843750px); }
+69.222222% { transform:translateX(67.484375px); }
+70.111111% { transform:translateX(77.125000px); }
+71.000000% { transform:translateX(86.765625px); }
+78.888889% { transform:translateX(77.125000px); }
+79.777778% { transform:translateX(67.484375px); }
+80.666667% { transform:translateX(57.843750px); }
+81.555556% { transform:translateX(48.203125px); }
+82.444444% { transform:translateX(38.562500px); }
+83.333333% { transform:translateX(28.921875px); }
+84.222222% { transform:translateX(19.281250px); }
+85.111111% { transform:translateX(9.640625px); }
 86.000000% { transform:translateX(0.000000px); }
 100.000000% { transform:translateX(0.000000px); }
 }
 @media (prefers-reduced-motion: reduce) {
 .typing-letter { animation:none; opacity:1; }
-.typing-cisco, .typing-rede { display:none; }
+.typing-cisco, .typing-microsoft { display:none; }
 .typing-cursor { animation:none; transform:translateX(86.765625px); }
 .typing-cursor-block { animation:none; }
 }
@@ -210,7 +230,7 @@ text {font-family: "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; f
 <text x="234" y="732" fill="#8192a7" style="font-size:16px" >:~$</text>
 <g class="typing-word typing-security" aria-label="Segurança"><text y="732" x="280.000000" class="typing-letter terminal-security-0">S</text><text y="732" x="289.640625" class="typing-letter terminal-security-1">e</text><text y="732" x="299.281250" class="typing-letter terminal-security-2">g</text><text y="732" x="308.921875" class="typing-letter terminal-security-3">u</text><text y="732" x="318.562500" class="typing-letter terminal-security-4">r</text><text y="732" x="328.203125" class="typing-letter terminal-security-5">a</text><text y="732" x="337.843750" class="typing-letter terminal-security-6">n</text><text y="732" x="347.484375" class="typing-letter terminal-security-7">ç</text><text y="732" x="357.125000" class="typing-letter terminal-security-8">a</text></g>
 <g class="typing-word typing-cisco" aria-label="Cisco"><text y="732" x="280.000000" class="typing-letter terminal-cisco-0">C</text><text y="732" x="289.640625" class="typing-letter terminal-cisco-1">i</text><text y="732" x="299.281250" class="typing-letter terminal-cisco-2">s</text><text y="732" x="308.921875" class="typing-letter terminal-cisco-3">c</text><text y="732" x="318.562500" class="typing-letter terminal-cisco-4">o</text></g>
-<g class="typing-word typing-rede" aria-label="Rede"><text y="732" x="280.000000" class="typing-letter terminal-rede-0">R</text><text y="732" x="289.640625" class="typing-letter terminal-rede-1">e</text><text y="732" x="299.281250" class="typing-letter terminal-rede-2">d</text><text y="732" x="308.921875" class="typing-letter terminal-rede-3">e</text></g>
+<g class="typing-word typing-microsoft" aria-label="Microsoft"><text y="732" x="280.000000" class="typing-letter terminal-microsoft-0">M</text><text y="732" x="289.640625" class="typing-letter terminal-microsoft-1">i</text><text y="732" x="299.281250" class="typing-letter terminal-microsoft-2">c</text><text y="732" x="308.921875" class="typing-letter terminal-microsoft-3">r</text><text y="732" x="318.562500" class="typing-letter terminal-microsoft-4">o</text><text y="732" x="328.203125" class="typing-letter terminal-microsoft-5">s</text><text y="732" x="337.843750" class="typing-letter terminal-microsoft-6">o</text><text y="732" x="347.484375" class="typing-letter terminal-microsoft-7">f</text><text y="732" x="357.125000" class="typing-letter terminal-microsoft-8">t</text></g>
 <g class="typing-cursor"><rect x="280" y="717" width="9.64" height="18" rx="1" fill="#70d7dd" class="typing-cursor-block"/></g>
 <text x="1168" y="731" fill="#8192a7" style="font-size:13px" text-anchor="end">redes · segurança · código</text>
 </svg>
